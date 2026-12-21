@@ -81,17 +81,8 @@ The expenses are calculated as a product sum of, the _estimated cost_, and the _
 Feel free to copy the file to your own drive and make any edits that best fit your use case. For instance, if you already have a part, I tend to mark it as "Purchased" with a $0.00 price as I've either borrowed it from older projects or dumpster-dove for it (lol)
  
 
-![image](https://github.com/user-attachments/assets/c7400cf9-e3f5-4fa3-a4e6-ebf111968afb) 
+![image](https://github.com/user-attachments/assets/c7400cf9-e3f5-4fa3-a4e6-ebf111968afb)
 
+## Join in
 
-
-
-
-
-
-
-
-
-
-
-
+If you're turning waste plastic into something useful or beautiful, or you've built your own bottle puller, I'd love to see it. Share it in [Discussions](https://github.com/Sensei82013/PET-Bottle-Recycler/discussions), open an [issue](https://github.com/Sensei82013/PET-Bottle-Recycler/issues), or say hi on [LinkedIn](https://www.linkedin.com/in/tobi-spitz-58b64a1b7/).
